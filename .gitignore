@@ -14,3 +14,12 @@ dist/
 
 # macOS files
 .DS_Store
+
+# Playwright generated files
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+
+# Playwright authentication state
+playwright/.auth/
