@@ -1,0 +1,25 @@
+
+# Installed npm packages
+node_modules/
+
+# Compiled TypeScript output
+dist/
+
+# TypeScript incremental build files
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+
+# macOS files
+.DS_Store
+
+# Playwright generated files
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+
+# Playwright authentication state
+playwright/.auth/

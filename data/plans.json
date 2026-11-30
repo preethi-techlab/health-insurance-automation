@@ -1,0 +1,21 @@
+
+{
+  "plans": [
+    {
+      "planId": "PLAN-001",
+      "zipCode": "60564",
+      "carrier": "Demo Health",
+      "monthlyPremium": 350,
+      "deductible": 2500,
+      "planType": "PPO"
+    },
+        {
+      "planId": "PLAN-002",
+      "zipCode": "60564",
+      "carrier": "Sample Care",
+      "monthlyPremium": 290,
+      "deductible": 4000,
+      "planType": "HMO"
+    }
+  ]
+}
