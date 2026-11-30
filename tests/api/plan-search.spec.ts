@@ -32,7 +32,14 @@ test("HIM-2-TC02: Search ZIP code with no available plans", async ({ request }) 
 test("HIM-2-TC03: Search using an invalid ZIP code", async ({ request }) => {
 
   const response = await request.get("/api/plans?zip=1234");
+
   expect(response.status()).toBe(400);
+
+  const responseBody = await response.json();
+
+  expect(responseBody.message).toBe(
+    "Please enter a valid 5-digit ZIP code."
+  );
 
 });
 
